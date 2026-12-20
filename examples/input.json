@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "sku": "A",
+      "stock": 6,
+      "inbound": 2,
+      "daily": 3,
+      "lead_days": 4,
+      "reserve": 2,
+      "pack": 4
+    },
+    {
+      "sku": "B",
+      "stock": 10,
+      "inbound": 0,
+      "daily": 1,
+      "lead_days": 1,
+      "reserve": 1,
+      "pack": 2
+    }
+  ]
+}
